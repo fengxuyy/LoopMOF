@@ -1,0 +1,24 @@
+# Python 3.11, the versions used for the paper.
+# The models were trained and sampled with the ROCm 6.2.4 build of torch 2.6.0 on AMD MI250X GPUs; the CUDA build of the
+# same version runs the same code.
+torch==2.6.0
+numpy==2.2.6
+scipy==1.17.1
+pandas==3.0.5
+pymatgen==2024.10.22
+ase==3.29.0
+rdkit==2025.3.3
+networkx==3.6.1
+PyYAML==6.0.3
+spglib==2.7.0
+
+# relaxation (scripts/relax.py): Orb-v3 with DFT-D3(BJ) for every evaluation, MACE-MP-0 for the stability pairs
+orb-models==0.5.5
+torch-dftd==0.5.3
+mace-torch==0.3.16
+
+# checks (scripts/check.py): MOFChecker, its bond rule (also the bond rule of the models) and EQeq charges
+mofchecker==0.9.6
+structuregraph-helpers==0.0.9
+pyeqeq==0.0.10
+scikit-learn==1.6.1
