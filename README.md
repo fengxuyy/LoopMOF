@@ -1,6 +1,4 @@
-# LoopMOF
-
-Code of the paper *LoopMOF: Looped Diffusion for All-Atom Generation of Metal–Organic Frameworks*.
+<p align="center"><img src="docs/cover.png" alt="LoopMOF" width="100%"></p>
 
 LoopMOF generates metal–organic frameworks with all of their atoms, hydrogens included, in two stages. Stage 1 is a
 small causal transformer that writes the composition and the unit cell as a sequence of tokens. Stage 2 is a looped
