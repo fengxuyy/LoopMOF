@@ -26,8 +26,8 @@ checks and the analyses run on CPU.
 
 | Resource | Location |
 |---|---|
-| Supplementary data (all models and data below, and a copy of this code) | Zenodo: [10.5281/zenodo.24802722](https://doi.org/10.5281/zenodo.24802722) |
-| LoopMOF-base and LoopMOF-finetuned model files | Hugging Face: [fengxuyy/LoopMOF](https://huggingface.co/fengxuyy/LoopMOF) |
+| Supplementary data (all models and data below, and a copy of this code) | [Zenodo](https://doi.org/10.5281/zenodo.24802722) |
+| LoopMOF-base and LoopMOF-finetuned model files | [Hugging Face](https://huggingface.co/fengxuyy/LoopMOF) |
 | The LoopMOF database, searchable in the browser | [loopmof.com](https://loopmof.com) |
 
 The trained models, the training data, the LoopMOF database and the data of every experiment are released with the
